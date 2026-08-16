@@ -2,7 +2,7 @@
 
 The easiest way to automatically save, manage, and send Gmail templates (canned responses) along with their attached files (PDF, DOCX, images, and more).
 
-## 🚀 [Download from Chrome Web Store](https://chromewebstore.google.com/detail/gmail-template-with-attac/hjcimclbngkniadbmnncnpiafjepjhne?authuser=0&hl=en)
+## 🚀 [Download from Chrome Web Store](https://chromewebstore.google.com/detail/gmail-template-with-attac/hjcimclbngkniadbmnncnpiafjepjhne?authuser=0&hl=en&utm_campaign=github)
 
 Standard Gmail templates do not support saving attached files. Every time you send a canned response, you have to manually re-attach your documents, price lists, or invoices. 
 
@@ -19,7 +19,7 @@ Standard Gmail templates do not support saving attached files. Every time you se
 ---
 
 ## How to Save a Gmail Template with an Attachment
-1. Install the extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/gmail-template-with-attac/hjcimclbngkniadbmnncnpiafjepjhne?authuser=0&hl=en).
+1. Install the extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/gmail-template-with-attac/hjcimclbngkniadbmnncnpiafjepjhne?authuser=0&hl=en&utm_campaign=github).
 2. Open Gmail and click **Compose** to create a new email.
 3. Attach the files you want to save with your template.
 4. Click the extension icon in the toolbar and select **Save as Template**.
@@ -38,4 +38,4 @@ No, the extension supports multiple attachments of any standard file type, respe
 ---
 
 ## 🔗 Useful Links
-* (https://chromewebstore.google.com/detail/gmail-template-with-attac/hjcimclbngkniadbmnncnpiafjepjhne?authuser=0&hl=en)
+* [Install Extension on Chrome Web Store](https://chromewebstore.google.com/detail/gmail-template-with-attac/hjcimclbngkniadbmnncnpiafjepjhne?authuser=0&hl=en&utm_campaign=github)
